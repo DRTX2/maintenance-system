@@ -2,6 +2,8 @@
 
 A comprehensive **web system designed for public institutions** to manage inventories, maintenance routines, and auditing responsibilities. Built using **RESTful services**, it integrates a secure and scalable architecture with a rich user interface.
 
+![Inventory dashboard](docs/screenshot.png)
+
 ---
 
 ## 🔍 Key Features
